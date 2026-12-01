@@ -5,5 +5,5 @@ class HashTable:
         self.bucket = [None] * capacity 
     def _get_index(self, key):
         hash_value = hash(key)
-        index = hash_value % self.size
+        index = hash_value % self.capacity
         return index
