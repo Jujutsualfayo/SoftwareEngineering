@@ -17,6 +17,6 @@ index = ht._get_index("Benjamin")
 assert 0 <= index <= 7
 print("index in range:", index)
 
-# Bonus: same key gives the same index every time
+
 assert ht._get_index("Benjamin") == ht._get_index("Benjamin")
 print("deterministic")
