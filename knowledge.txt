@@ -786,6 +786,24 @@ Delete	O(1)           	  O(n)
 *Worst case occurs when all keys collide. Resizing is O(n) but amortized O(1) per insert.
 Space: O(n)
 
+* 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
