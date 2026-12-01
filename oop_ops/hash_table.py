@@ -3,3 +3,7 @@ class HashTable:
         self.capacity = capacity
         self.size = 0
         self.bucket = [None] * capacity 
+    def _get_index(self, key):
+        hash_value = hash(key)
+        index = hash_value % self.size
+        return index
